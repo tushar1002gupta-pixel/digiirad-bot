@@ -29,7 +29,7 @@ jobs:
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
       IG_HANDLE: ${{ vars.IG_HANDLE }}
       BRAND_NAME: ${{ vars.BRAND_NAME }}
-            PUBLISH_MODE: ${{ vars.PUBLISH_MODE }}
+      PUBLISH_MODE: ${{ vars.PUBLISH_MODE }}
       MAKE_WEBHOOK_URL: ${{ secrets.MAKE_WEBHOOK_URL }}
     steps:
       - uses: actions/checkout@v4
