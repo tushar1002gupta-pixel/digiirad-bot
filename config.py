@@ -12,7 +12,11 @@ GEMINI_MODEL = env("GEMINI_MODEL", "gemini-2.5-flash")
 
 IG_USER_ID = env("IG_USER_ID")
 IG_ACCESS_TOKEN = env("IG_ACCESS_TOKEN")
-GRAPH_VERSION = env("GRAPH_VERSION", "v23.0")
+GRAPH_VERSION = env("GRAPH_VERSION", "v26.0")
+
+# How the finished post is delivered: "graph" (Meta API), "make" (Make.com webhook), "manual" (you post it yourself)
+PUBLISH_MODE = env("PUBLISH_MODE", "manual").lower()
+MAKE_WEBHOOK_URL = env("MAKE_WEBHOOK_URL")
 
 TELEGRAM_BOT_TOKEN = env("TELEGRAM_BOT_TOKEN")
 TELEGRAM_CHAT_ID = env("TELEGRAM_CHAT_ID")
