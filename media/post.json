@@ -1,15 +1,10 @@
 {
-  "type": "carousel",
+  "type": "reel",
   "files": [
-    "20261130_slide1.jpg",
-    "20261130_slide2.jpg",
-    "20261130_slide3.jpg",
-    "20261130_slide4.jpg",
-    "20261130_slide5.jpg",
-    "20261130_slide6.jpg"
+    "20261130_reel.mp4"
   ],
-  "caption": "Big update for Google Ads marketers! 🚀\n\nGoogle has rolled out a fresh design for the Performance Max Asset Group section. Assets are now neatly organized in a left-side navigation panel with clear asset counts and upfront policy checks.\n\nSource: Search Engine Roundtable\n\nWant to stay ahead in digital marketing? Follow @digiirada and save this post for later! 📌\n\n#GoogleAds #PerformanceMax #DigitalMarketing #PMax #MarketingUpdates #DigiIrada #PPC #DigitalMarketingIndia",
+  "caption": "Are your SEO tests missing AI visibility changes? 🚀\n\nA recent analysis by SearchPilot shows that page changes can shift Google AI impressions while leaving organic traffic completely unchanged.\n\nLearn how to track both metrics to stay ahead.\n\nSource: Search Engine Journal\n\nFollow @digiirada for more digital marketing tips! Save this post for later. 📌\n\n#SEO #DigitalMarketing #GoogleAI #SearchConsole #SEOTips #ContentMarketing #SearchPilot #DigiIrada",
   "stamp": "20261130",
-  "link": "https://www.seroundtable.com/google-ads-refreshes-performance-max-asset-group-42632.html",
-  "title": "Google Ads Refreshes Performance Max Asset Group Section"
+  "link": "https://www.searchenginejournal.com/google-ai-impressions-no-clear-traffic-change-searchpilot/599461/",
+  "title": "Google AI Impressions Moved With No Clear Traffic Change In 10 Tests via @sejournal, @MattGSouthern"
 }
