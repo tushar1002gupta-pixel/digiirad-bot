@@ -1,0 +1,11 @@
+Google just revealed how AI Search ranks web pages! 🔍
+
+Google uses a custom Gemini model alongside classic core ranking systems.
+
+AI Overviews pulls snippets from top pages to ground its answers with facts. To improve your visibility, structure your content logically with clear passages for each subtopic.
+
+Source: Search Engine Journal
+
+Follow @digiirada for practical digital marketing updates and save this post for your SEO notes! 📌
+
+#SEO #GoogleAI #AIOverviews #SearchEngineOptimization #DigitalMarketing #SEONews #GoogleSearch #MarketingTips
