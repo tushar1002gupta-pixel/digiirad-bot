@@ -1,29 +1,49 @@
-import json, re, time, requests
-from config import GEMINI_API_KEY, GEMINI_MODEL, BRAND, HANDLE
+import json, os, re, time, requests
+from config import GEMINI_API_KEY, BRAND, HANDLE
 
 
-def _call(prompt, retries=4):
+# Model names get retired over time, so try several. Set GEMINI_MODEL to force a specific one.
+_MODELS = [m for m in dict.fromkeys([
+    os.getenv("GEMINI_MODEL") or "", "gemini-flash-latest", "gemini-3.7-flash",
+    "gemini-3.5-flash", "gemini-2.5-flash", "gemini-2.5-flash-lite"]) if m]
+_working = None
+
+
+def _call(prompt, retries=3):
+    global _working
     if not GEMINI_API_KEY:
         raise RuntimeError("GEMINI_API_KEY is not set")
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent"
     body = {"contents": [{"parts": [{"text": prompt}]}],
             "generationConfig": {"temperature": 0.6, "responseMimeType": "application/json"}}
+    order = ([_working] + [m for m in _MODELS if m != _working]) if _working else list(_MODELS)
     last = ""
-    for attempt in range(retries):
-        r = requests.post(url, headers={"x-goog-api-key": GEMINI_API_KEY}, json=body, timeout=120)
-        if r.status_code in (429, 500, 503):
-            last = r.text[:300]
-            time.sleep(20 * (attempt + 1))
-            continue
-        r.raise_for_status()
-        text = r.json()["candidates"][0]["content"]["parts"][0]["text"]
-        text = re.sub(r"^```(?:json)?|```$", "", text.strip(), flags=re.M).strip()
-        try:
-            return json.loads(text)
-        except json.JSONDecodeError:
-            last = text[:300]
-            time.sleep(3)
-    raise RuntimeError(f"Gemini call failed: {last}")
+    for model in order:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+        for attempt in range(retries):
+            r = requests.post(url, headers={"x-goog-api-key": GEMINI_API_KEY}, json=body, timeout=120)
+            if r.status_code == 404:                      # model name not available: try the next one
+                last = f"{model}: not available"
+                print(f"[gemini] {last}")
+                break
+            if r.status_code in (429, 500, 503):          # busy or quota: wait, then try the next model
+                last = f"{model}: {r.status_code} {r.text[:200]}"
+                time.sleep(15 * (attempt + 1))
+                continue
+            if r.status_code >= 400:                      # bad key, no permission, etc.
+                raise RuntimeError(f"Gemini error {r.status_code}: {r.text[:400]}")
+            try:
+                text = r.json()["candidates"][0]["content"]["parts"][0]["text"]
+                text = re.sub(r"^```(?:json)?|```$", "", text.strip(), flags=re.M).strip()
+                data = json.loads(text)
+            except Exception:
+                last = f"{model}: unreadable answer"
+                time.sleep(3)
+                continue
+            if _working != model:
+                print(f"[gemini] using model {model}")
+            _working = model
+            return data
+    raise RuntimeError(f"Gemini call failed on all models. Last: {last}")
 
 
 def pick_story(cands):
