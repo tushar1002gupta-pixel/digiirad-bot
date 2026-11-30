@@ -1,11 +1,9 @@
-Google just revealed how AI Search ranks web pages! 🔍
+Big update for Google Ads marketers! 🚀
 
-Google uses a custom Gemini model alongside classic core ranking systems.
+Google has rolled out a fresh design for the Performance Max Asset Group section. Assets are now neatly organized in a left-side navigation panel with clear asset counts and upfront policy checks.
 
-AI Overviews pulls snippets from top pages to ground its answers with facts. To improve your visibility, structure your content logically with clear passages for each subtopic.
+Source: Search Engine Roundtable
 
-Source: Search Engine Journal
+Want to stay ahead in digital marketing? Follow @digiirada and save this post for later! 📌
 
-Follow @digiirada for practical digital marketing updates and save this post for your SEO notes! 📌
-
-#SEO #GoogleAI #AIOverviews #SearchEngineOptimization #DigitalMarketing #SEONews #GoogleSearch #MarketingTips
+#GoogleAds #PerformanceMax #DigitalMarketing #PMax #MarketingUpdates #DigiIrada #PPC #DigitalMarketingIndia
