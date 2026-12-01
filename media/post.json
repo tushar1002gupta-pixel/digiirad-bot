@@ -1,10 +1,15 @@
 {
-  "type": "reel",
+  "type": "carousel",
   "files": [
-    "20261201_reel.mp4"
+    "20261201_slide1.jpg",
+    "20261201_slide2.jpg",
+    "20261201_slide3.jpg",
+    "20261201_slide4.jpg",
+    "20261201_slide5.jpg",
+    "20261201_slide6.jpg"
   ],
-  "caption": "Google Ads just introduced a new feature called featured actions! 🚀\n\nWhen visitors arrive from a Search ad in the Google Search app, a communication banner appears at the top of your website to keep contact options visible.\n\nSource: Search Engine Roundtable\n\nFollow @digiirada for more digital marketing updates and save this post for later! 📌\n\n#GoogleAds #DigitalMarketing #PPC #LeadGeneration #SearchEngine #MarketingTips #DigiIrada #Ads",
+  "caption": "Google just released a powerful new dashboard for creators and businesses!\n\nYou can now see your web, social, and video properties combined in one Google Search Console report. Track your AI Search performance and see when your content takes off on Google.\n\nSource: Search Engine Roundtable\n\nFollow @digiirada for daily digital marketing tips and save this post for later!\n\n#GoogleSearchConsole #DigitalMarketing #SEOUpdate #ContentStrategy #GoogleSearch #SocialMediaMarketing #DigitalMarketingTips #DigiIrada",
   "stamp": "20261201",
-  "link": "https://www.seroundtable.com/google-ads-featured-actions-42655.html",
-  "title": "New Google Ads Featured Actions"
+  "link": "https://www.seroundtable.com/google-search-console-cross-property-dashboard-42649.html",
+  "title": "Google Search Console Cross Property Dashboard For Web, Social & Video"
 }
