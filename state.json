@@ -13,23 +13,24 @@
     "https://www.searchenginejournal.com/digital-pr-is-not-link-building-6-habits-to-drop/596210/",
     "https://ppc.land/miq-can-now-aim-ads-at-20-million-households-using-circana-purchase-data/",
     "https://www.searchenginejournal.com/complete-crawler-list-for-ai-user-agents-nov-2026/588766/",
-    "https://ppc.land/same-rules-fewer-words-google-trims-its-youtube-and-discover-ad-policy/"
+    "https://ppc.land/same-rules-fewer-words-google-trims-its-youtube-and-discover-ad-policy/",
+    "https://ppc.land/same-clicks-55-more-money-googles-black-friday-bill-at-nests-clients/"
   ],
   "rotation": {
     "theme_reel": [
       "charcoal",
       "forest",
-      "sunset"
+      "sunset",
+      "ocean"
     ],
     "layout_reel": [
-      0,
-      2,
-      1
+      2
     ],
     "music": [
       "assets/music/track10_city_groove.mp3",
       "assets/music/track05_lofi_study.mp3",
-      "assets/music/track12_quiet_focus.mp3"
+      "assets/music/track12_quiet_focus.mp3",
+      "assets/music/track08_deep_think.mp3"
     ],
     "theme_carousel": [
       "ocean"
@@ -38,6 +39,6 @@
       0
     ]
   },
-  "last_theme": "sunset",
+  "last_theme": "ocean",
   "tg_offset": 461152186
 }
