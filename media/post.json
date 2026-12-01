@@ -1,15 +1,10 @@
 {
-  "type": "carousel",
+  "type": "reel",
   "files": [
-    "20261201_slide1.jpg",
-    "20261201_slide2.jpg",
-    "20261201_slide3.jpg",
-    "20261201_slide4.jpg",
-    "20261201_slide5.jpg",
-    "20261201_slide6.jpg"
+    "20261202_reel.mp4"
   ],
-  "caption": "Big updates are live in Google Search Console for Generative AI features! 🚀\n\nYou can now track clicks, CTR, query groups, and AI impression share to see how your content performs in AI Overviews and AI Mode.\n\nSource: Search Engine Roundtable\n\nFollow @digiirada for more digital marketing updates and save this post for later! 📌\n\n#GoogleSearchConsole #SEOUpdate #DigitalMarketing #AISEO #GoogleAI #SEOTips #DigiIrada #MarketingNews",
-  "stamp": "20261201",
-  "link": "https://www.seroundtable.com/google-search-console-generative-ai-data-42650.html",
-  "title": "Google Search Console Generative Al Click, Query & Impression Share Data"
+  "caption": "Are you treating digital PR like traditional link building? Traditional tactics do not translate, and PR pros now heavily outnumber journalists in the US. 🚀\n\nLearn why you need to drop old volume-chasing habits and look beyond basic links to measure success.\n\nSource: Search Engine Journal\n\nFollow @digiirada for more digital marketing tips and save this post for later! 📌\n\n#DigitalPR #LinkBuilding #SEO #DigitalMarketing #MarketingTips #ContentMarketing #SearchEngineJournal #DigiIrada",
+  "stamp": "20261202",
+  "link": "https://www.searchenginejournal.com/digital-pr-is-not-link-building-6-habits-to-drop/596210/",
+  "title": "Digital PR Is Not Link Building – 6 Habits To Drop"
 }
