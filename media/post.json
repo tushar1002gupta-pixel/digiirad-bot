@@ -1,15 +1,10 @@
 {
-  "type": "carousel",
+  "type": "reel",
   "files": [
-    "20261202_slide1.jpg",
-    "20261202_slide2.jpg",
-    "20261202_slide3.jpg",
-    "20261202_slide4.jpg",
-    "20261202_slide5.jpg",
-    "20261202_slide6.jpg"
+    "20261202_reel.mp4"
   ],
-  "caption": "Big changes for creators and publishers on Google! 🚀\n\nGoogle has officially combined Discover follows and Search preferred sources into one feature called Favorites. Plus, Search profiles are rolling out worldwide for qualified creators.\n\nMake sure to update your site's buttons and links to the new Favorites branding today.\n\nSource: Search Engine Journal\n\nFollow @digiirada for more digital marketing updates and save this post for later! 📌\n\n#GoogleUpdate #SEO #DigitalMarketing #GoogleSearch #ContentCreators #Publishers #SearchEngineJournal #DigiIrada",
+  "caption": "Google Search Profiles are officially rolling out worldwide! 🚀\n\nCreators and publishers now have a central place in Search to showcase articles, videos, and social posts. Plus, new insights and analytics are coming to help track top-performing content.\n\nSource: Search Engine Roundtable\n\nFollow @digiirada for more updates and save this post for later! 📌\n\n#GoogleSearch #DigitalMarketing #ContentCreators #SEOUpdates #SocialMediaMarketing #GoogleUpdate #DigiIrada #MarketingTips",
   "stamp": "20261202",
-  "link": "https://www.searchenginejournal.com/google-merges-preferred-sources-discover-follows-favorites/599557/",
-  "title": "Google Merges Preferred Sources & Discover Follows Into Favorites via @sejournal, @MattGSouthern"
+  "link": "https://www.seroundtable.com/google-search-profiles-goes-global-with-insights-42648.html",
+  "title": "Google Search Profiles Goes Global With Insights"
 }
