@@ -1,15 +1,10 @@
 {
-  "type": "carousel",
+  "type": "reel",
   "files": [
-    "20261202_slide1.jpg",
-    "20261202_slide2.jpg",
-    "20261202_slide3.jpg",
-    "20261202_slide4.jpg",
-    "20261202_slide5.jpg",
-    "20261202_slide6.jpg"
+    "20261202_reel.mp4"
   ],
-  "caption": "Are AI crawlers slowing down your website? 🤖\n\nA new complete list of AI user-agents has been released to help digital marketers and business owners manage bot traffic without losing real customers using AI research tools.\n\nSource: Search Engine Journal\n\nFollow @digiirada for more digital marketing tips and save this post for later!\n\n#DigitalMarketing #AICrawlers #SEO #SearchEngineJournal #WebTraffic #MarketingTips #DigiIrada #AI",
+  "caption": "Big update for digital marketers! 📢\n\nGoogle is trimming its YouTube and Discover feed ad policy wording by December 2026 to streamline guidelines.\n\nWhat this means for you: The actual rules on spelling, capitalization, and image quality are not changing. They just live on the main Editorial policy page now.\n\nSource: PPC Land\n\nFollow @digiirada for more digital marketing updates and save this post for later! 📌\n\n#GoogleAds #YouTubeAds #DigitalMarketing #PPC #MarketingNews #OnlineAdvertising #DigiIrada #MarketingTips",
   "stamp": "20261202",
-  "link": "https://www.searchenginejournal.com/complete-crawler-list-for-ai-user-agents-nov-2026/588766/",
-  "title": "Complete Crawler List For AI User-Agents (Nov 2026) via @sejournal, @vahandev"
+  "link": "https://ppc.land/same-rules-fewer-words-google-trims-its-youtube-and-discover-ad-policy/",
+  "title": "Same rules, fewer words: Google trims its YouTube and Discover ad policy"
 }
