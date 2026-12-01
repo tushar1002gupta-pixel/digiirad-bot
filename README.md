@@ -2,7 +2,7 @@
 
 Every day at **7:30 PM IST** it picks the best digital marketing news (Google Ads, Meta, SEO, Bing),
 writes the content with Gemini, makes the visuals and posts them.
-**Even dates = 6-slide carousel. Odd dates = 10-second reel.**
+**Every day = 6-slide carousel, posted automatically. Reels are made when you run the workflow by hand, then wait for your OK in Telegram.**
 
 Runs free on GitHub Actions. Your computer does not need to be on.
 

@@ -18,6 +18,11 @@ GRAPH_VERSION = env("GRAPH_VERSION", "v26.0")
 PUBLISH_MODE = env("PUBLISH_MODE", "manual").lower()
 MAKE_WEBHOOK_URL = env("MAKE_WEBHOOK_URL")
 
+# Reels: "approve" = send the reel to your Telegram; it is posted after you reply OK (default);
+#        "draft"   = only send it to Telegram, you post it yourself with a song from Instagram;
+#        "auto"    = post it automatically (with the bot's built-in music).
+REEL_DELIVERY = env("REEL_DELIVERY", "approve").lower()
+
 TELEGRAM_BOT_TOKEN = env("TELEGRAM_BOT_TOKEN")
 TELEGRAM_CHAT_ID = env("TELEGRAM_CHAT_ID")
 
