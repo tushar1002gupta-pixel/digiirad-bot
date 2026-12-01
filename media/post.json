@@ -1,10 +1,15 @@
 {
-  "type": "reel",
+  "type": "carousel",
   "files": [
-    "20261202_reel.mp4"
+    "20261202_slide1.jpg",
+    "20261202_slide2.jpg",
+    "20261202_slide3.jpg",
+    "20261202_slide4.jpg",
+    "20261202_slide5.jpg",
+    "20261202_slide6.jpg"
   ],
-  "caption": "Big update in programmatic advertising as MiQ expands its data integration!\n\nMiQ has widened the purchase data inside its Sigma platform using Circana retail data. This raises shopper coverage to 20 million households and draws on 1.6 billion verified purchase transactions.\n\nMarketers can now aim ads using actual purchase behavior, helping brands identify growth opportunities and measure sales impact.\n\nSource: PPC Land\n\nFollow @digiirada for more digital marketing updates. Save this post to read later!\n\n#DigitalMarketing #ProgrammaticAds #MarketingNews #AdTech #MediaBuying #MarketingStrategy #DigitalAdvertising #DigiIrada",
+  "caption": "Are AI crawlers slowing down your website? 🤖\n\nA new complete list of AI user-agents has been released to help digital marketers and business owners manage bot traffic without losing real customers using AI research tools.\n\nSource: Search Engine Journal\n\nFollow @digiirada for more digital marketing tips and save this post for later!\n\n#DigitalMarketing #AICrawlers #SEO #SearchEngineJournal #WebTraffic #MarketingTips #DigiIrada #AI",
   "stamp": "20261202",
-  "link": "https://ppc.land/miq-can-now-aim-ads-at-20-million-households-using-circana-purchase-data/",
-  "title": "MiQ can now aim ads at 20 million households using Circana purchase data"
+  "link": "https://www.searchenginejournal.com/complete-crawler-list-for-ai-user-agents-nov-2026/588766/",
+  "title": "Complete Crawler List For AI User-Agents (Nov 2026) via @sejournal, @vahandev"
 }
