@@ -11,7 +11,8 @@
     "https://www.seroundtable.com/google-search-console-cross-property-dashboard-42649.html",
     "https://www.seroundtable.com/google-search-console-generative-ai-data-42650.html",
     "https://www.searchenginejournal.com/digital-pr-is-not-link-building-6-habits-to-drop/596210/",
-    "https://ppc.land/miq-can-now-aim-ads-at-20-million-households-using-circana-purchase-data/"
+    "https://ppc.land/miq-can-now-aim-ads-at-20-million-households-using-circana-purchase-data/",
+    "https://www.searchenginejournal.com/complete-crawler-list-for-ai-user-agents-nov-2026/588766/"
   ],
   "rotation": {
     "theme_reel": [
@@ -25,7 +26,13 @@
     "music": [
       "assets/music/track10_city_groove.mp3",
       "assets/music/track05_lofi_study.mp3"
+    ],
+    "theme_carousel": [
+      "ocean"
+    ],
+    "layout_carousel": [
+      0
     ]
   },
-  "last_theme": "forest"
+  "last_theme": "ocean"
 }
