@@ -14,7 +14,8 @@
     "https://ppc.land/miq-can-now-aim-ads-at-20-million-households-using-circana-purchase-data/",
     "https://www.searchenginejournal.com/complete-crawler-list-for-ai-user-agents-nov-2026/588766/",
     "https://ppc.land/same-rules-fewer-words-google-trims-its-youtube-and-discover-ad-policy/",
-    "https://ppc.land/same-clicks-55-more-money-googles-black-friday-bill-at-nests-clients/"
+    "https://ppc.land/same-clicks-55-more-money-googles-black-friday-bill-at-nests-clients/",
+    "https://www.searchenginejournal.com/google-merges-preferred-sources-discover-follows-favorites/599557/"
   ],
   "rotation": {
     "theme_reel": [
@@ -33,12 +34,14 @@
       "assets/music/track08_deep_think.mp3"
     ],
     "theme_carousel": [
-      "ocean"
+      "ocean",
+      "midnight"
     ],
     "layout_carousel": [
-      0
+      0,
+      2
     ]
   },
-  "last_theme": "ocean",
+  "last_theme": "midnight",
   "tg_offset": 461152187
 }
