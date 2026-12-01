@@ -6,8 +6,12 @@ on:
   workflow_dispatch:
     inputs:
       post_type:
-        description: "auto / carousel / reel"
-        default: "auto"
+        description: "carousel = posts automatically | reel = sent to Telegram for your approval"
+        type: choice
+        options:
+          - carousel
+          - reel
+        default: "carousel"
       dry_run:
         description: "true = generate only, do not post"
         default: "false"
@@ -31,6 +35,7 @@ jobs:
       BRAND_NAME: ${{ vars.BRAND_NAME }}
       PUBLISH_MODE: ${{ vars.PUBLISH_MODE }}
       MAKE_WEBHOOK_URL: ${{ secrets.MAKE_WEBHOOK_URL }}
+      REEL_DELIVERY: ${{ vars.REEL_DELIVERY }}
     steps:
       - uses: actions/checkout@v4
 
@@ -63,7 +68,8 @@ jobs:
       - name: Save posted history
         if: ${{ github.event.inputs.dry_run != 'true' }}
         run: |
-          git add state.json
+          git add -A state.json
+          git add -A pending.json 2>/dev/null || true
           git commit -m "state $(date -u +%F)" || echo "nothing to commit"
           git pull --rebase
           git push
