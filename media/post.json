@@ -1,10 +1,15 @@
 {
-  "type": "reel",
+  "type": "carousel",
   "files": [
-    "20261202_reel.mp4"
+    "20261202_slide1.jpg",
+    "20261202_slide2.jpg",
+    "20261202_slide3.jpg",
+    "20261202_slide4.jpg",
+    "20261202_slide5.jpg",
+    "20261202_slide6.jpg"
   ],
-  "caption": "Did Google ads get way more expensive for you? Brands working with UK agency Nest Commerce spent 55% more on Google over Black Friday weekend compared to a year earlier, getting almost the exact same number of clicks. Most of the increase happened in Performance Max and brand campaigns.\n\nSource: PPC Land\n\nWant to master digital marketing? Follow @digiirada and save this post for later!\n\n#GoogleAds #DigitalMarketing #PPC #PerformanceMax #MarketingStrategy #BlackFriday #PaidSearch #DigiIrada",
+  "caption": "Big changes for creators and publishers on Google! 🚀\n\nGoogle has officially combined Discover follows and Search preferred sources into one feature called Favorites. Plus, Search profiles are rolling out worldwide for qualified creators.\n\nMake sure to update your site's buttons and links to the new Favorites branding today.\n\nSource: Search Engine Journal\n\nFollow @digiirada for more digital marketing updates and save this post for later! 📌\n\n#GoogleUpdate #SEO #DigitalMarketing #GoogleSearch #ContentCreators #Publishers #SearchEngineJournal #DigiIrada",
   "stamp": "20261202",
-  "link": "https://ppc.land/same-clicks-55-more-money-googles-black-friday-bill-at-nests-clients/",
-  "title": "Same clicks, 55% more money: Google's Black Friday bill at Nest's clients"
+  "link": "https://www.searchenginejournal.com/google-merges-preferred-sources-discover-follows-favorites/599557/",
+  "title": "Google Merges Preferred Sources & Discover Follows Into Favorites via @sejournal, @MattGSouthern"
 }
