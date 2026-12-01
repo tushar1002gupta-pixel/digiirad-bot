@@ -15,23 +15,27 @@
     "https://www.searchenginejournal.com/complete-crawler-list-for-ai-user-agents-nov-2026/588766/",
     "https://ppc.land/same-rules-fewer-words-google-trims-its-youtube-and-discover-ad-policy/",
     "https://ppc.land/same-clicks-55-more-money-googles-black-friday-bill-at-nests-clients/",
-    "https://www.searchenginejournal.com/google-merges-preferred-sources-discover-follows-favorites/599557/"
+    "https://www.searchenginejournal.com/google-merges-preferred-sources-discover-follows-favorites/599557/",
+    "https://www.seroundtable.com/google-search-profiles-goes-global-with-insights-42648.html"
   ],
   "rotation": {
     "theme_reel": [
       "charcoal",
       "forest",
       "sunset",
-      "ocean"
+      "ocean",
+      "royal"
     ],
     "layout_reel": [
-      2
+      2,
+      1
     ],
     "music": [
       "assets/music/track10_city_groove.mp3",
       "assets/music/track05_lofi_study.mp3",
       "assets/music/track12_quiet_focus.mp3",
-      "assets/music/track08_deep_think.mp3"
+      "assets/music/track08_deep_think.mp3",
+      "assets/music/track01_calm_focus.mp3"
     ],
     "theme_carousel": [
       "ocean",
@@ -42,6 +46,6 @@
       2
     ]
   },
-  "last_theme": "midnight",
+  "last_theme": "royal",
   "tg_offset": 461152187
 }
