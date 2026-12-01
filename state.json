@@ -10,18 +10,22 @@
     "https://www.seroundtable.com/google-ads-featured-actions-42655.html",
     "https://www.seroundtable.com/google-search-console-cross-property-dashboard-42649.html",
     "https://www.seroundtable.com/google-search-console-generative-ai-data-42650.html",
-    "https://www.searchenginejournal.com/digital-pr-is-not-link-building-6-habits-to-drop/596210/"
+    "https://www.searchenginejournal.com/digital-pr-is-not-link-building-6-habits-to-drop/596210/",
+    "https://ppc.land/miq-can-now-aim-ads-at-20-million-households-using-circana-purchase-data/"
   ],
   "rotation": {
     "theme_reel": [
-      "charcoal"
+      "charcoal",
+      "forest"
     ],
     "layout_reel": [
-      0
+      0,
+      2
     ],
     "music": [
-      "assets/music/track10_city_groove.mp3"
+      "assets/music/track10_city_groove.mp3",
+      "assets/music/track05_lofi_study.mp3"
     ]
   },
-  "last_theme": "charcoal"
+  "last_theme": "forest"
 }
