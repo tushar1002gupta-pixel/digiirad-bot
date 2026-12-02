@@ -18,7 +18,8 @@
     "https://www.searchenginejournal.com/google-merges-preferred-sources-discover-follows-favorites/599557/",
     "https://www.seroundtable.com/google-search-profiles-goes-global-with-insights-42648.html",
     "https://ppc.land/shopify-merchants-sell-18-1bn-as-california-fines-fedex-and-acast-buys-libsyn/",
-    "https://www.socialmediatoday.com/news/google-launches-new-data-tools-amid-ai-shift/876092/"
+    "https://www.socialmediatoday.com/news/google-launches-new-data-tools-amid-ai-shift/876092/",
+    "https://www.socialmediatoday.com/news/meta-announces-twelfth-new-app-of-2026/876094/"
   ],
   "rotation": {
     "theme_reel": [
@@ -30,14 +31,16 @@
     ],
     "layout_reel": [
       2,
-      1
+      1,
+      0
     ],
     "music": [
       "assets/music/track10_city_groove.mp3",
       "assets/music/track05_lofi_study.mp3",
       "assets/music/track12_quiet_focus.mp3",
       "assets/music/track08_deep_think.mp3",
-      "assets/music/track01_calm_focus.mp3"
+      "assets/music/track01_calm_focus.mp3",
+      "assets/music/track09_hopeful_rise.mp3"
     ],
     "theme_carousel": [
       "ocean",
@@ -47,8 +50,12 @@
     ],
     "layout_carousel": [
       2
+    ],
+    "theme_reel_light": [
+      "cream"
     ]
   },
-  "last_theme": "light",
-  "tg_offset": 461152188
+  "last_theme": "cream",
+  "tg_offset": 461152188,
+  "reel_count": 1
 }
