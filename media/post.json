@@ -1,10 +1,15 @@
 {
-  "type": "reel",
+  "type": "carousel",
   "files": [
-    "20261202_reel.mp4"
+    "20261202_slide1.jpg",
+    "20261202_slide2.jpg",
+    "20261202_slide3.jpg",
+    "20261202_slide4.jpg",
+    "20261202_slide5.jpg",
+    "20261202_slide6.jpg"
   ],
-  "caption": "Google Search Profiles are officially rolling out worldwide! 🚀\n\nCreators and publishers now have a central place in Search to showcase articles, videos, and social posts. Plus, new insights and analytics are coming to help track top-performing content.\n\nSource: Search Engine Roundtable\n\nFollow @digiirada for more updates and save this post for later! 📌\n\n#GoogleSearch #DigitalMarketing #ContentCreators #SEOUpdates #SocialMediaMarketing #GoogleUpdate #DigiIrada #MarketingTips",
+  "caption": "Google ad costs surged over Black Friday! 📈\n\nA report by Nest Commerce showed Google ad spend rose 55% for the same clicks compared to last year. Performance Max CPC jumped 87%.\n\nOn the other hand, Meta cost per purchase fell 15%, and TikTok cost per click dropped 54%.\n\nSource: PPC Land\n\nFollow @digiirada to stay updated on digital marketing trends! Save this post for later. 💾\n\n#DigitalMarketing #GoogleAds #MetaAds #PPC #Ecommerce #PaidSearch #MarketingTips #DigiIrada",
   "stamp": "20261202",
-  "link": "https://www.seroundtable.com/google-search-profiles-goes-global-with-insights-42648.html",
-  "title": "Google Search Profiles Goes Global With Insights"
+  "link": "https://ppc.land/shopify-merchants-sell-18-1bn-as-california-fines-fedex-and-acast-buys-libsyn/",
+  "title": "Shopify merchants sell $18.1bn as California fines FedEx and Acast buys Libsyn"
 }
