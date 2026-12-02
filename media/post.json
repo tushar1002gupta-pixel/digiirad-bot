@@ -1,15 +1,10 @@
 {
-  "type": "carousel",
+  "type": "reel",
   "files": [
-    "20261202_slide1.jpg",
-    "20261202_slide2.jpg",
-    "20261202_slide3.jpg",
-    "20261202_slide4.jpg",
-    "20261202_slide5.jpg",
-    "20261202_slide6.jpg"
+    "20261202_reel.mp4"
   ],
-  "caption": "Google is releasing new data tools! 📊\n\nGoogle is working to help publishers manage traffic changes as discovery processes evolve with AI.\n\nThese tools aim to support publishers through evolving web traffic patterns.\n\nSource: Social Media Today\n\nFollow @digiirada for more digital marketing updates and save this post for later!\n\n#DigitalMarketing #GoogleUpdate #SEO #Publishers #AITrends #MarketingNews #TechNews #DigiIrada",
+  "caption": "Meta has just announced a brand new app focused on local events! \n\nThis app sources event listings directly from Instagram and Facebook to help users find local happenings easily.\n\nSource: Social Media Today\n\nFollow @digiirada for more digital marketing updates and save this post for later.\n\n#Meta #SocialMediaNews #DigitalMarketing #InstagramUpdate #FacebookEvents #MarketingTips #DigiIrada #LocalEvents",
   "stamp": "20261202",
-  "link": "https://www.socialmediatoday.com/news/google-launches-new-data-tools-amid-ai-shift/876092/",
-  "title": "Google launches new data tools amid AI shift"
+  "link": "https://www.socialmediatoday.com/news/meta-announces-twelfth-new-app-of-2026/876094/",
+  "title": "Meta announces twelfth new app of 2026"
 }
