@@ -7,27 +7,37 @@ _MODELS = [m for m in dict.fromkeys([
     os.getenv("GEMINI_MODEL") or "", "gemini-flash-latest", "gemini-3.7-flash",
     "gemini-3.5-flash", "gemini-2.5-flash", "gemini-2.5-flash-lite"]) if m]
 _working = None
+_dead = set()      # models that do not exist for this key (skipped for the rest of the run)
+MAX_WAIT = 75      # most seconds one call may spend waiting on a busy Gemini before giving up
 
 
-def _call(prompt, retries=3):
+def _call(prompt, retries=2):
     global _working
     if not GEMINI_API_KEY:
         raise RuntimeError("GEMINI_API_KEY is not set")
     body = {"contents": [{"parts": [{"text": prompt}]}],
             "generationConfig": {"temperature": 0.6, "responseMimeType": "application/json"}}
     order = ([_working] + [m for m in _MODELS if m != _working]) if _working else list(_MODELS)
-    last = ""
+    order = [m for m in order if m not in _dead] or list(_MODELS)
+    started, last = time.time(), ""
     for model in order:
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
         for attempt in range(retries):
-            r = requests.post(url, headers={"x-goog-api-key": GEMINI_API_KEY}, json=body, timeout=120)
-            if r.status_code == 404:                      # model name not available: try the next one
+            if time.time() - started > MAX_WAIT:
+                raise RuntimeError(f"Gemini is too busy right now (gave up after {MAX_WAIT}s). Last: {last}")
+            r = requests.post(url, headers={"x-goog-api-key": GEMINI_API_KEY}, json=body, timeout=60)
+            if r.status_code == 404:                      # this model name is not available: never retry it
+                _dead.add(model)
                 last = f"{model}: not available"
                 print(f"[gemini] {last}")
                 break
-            if r.status_code in (429, 500, 503):          # busy or quota: wait, then try the next model
-                last = f"{model}: {r.status_code} {r.text[:200]}"
-                time.sleep(15 * (attempt + 1))
+            if r.status_code == 429:                      # rate or quota limit: move straight to the next model
+                last = f"{model}: 429 limit reached"
+                print(f"[gemini] {last}")
+                break
+            if r.status_code in (500, 503):               # briefly busy: short wait, one more try
+                last = f"{model}: {r.status_code} busy"
+                time.sleep(4 * (attempt + 1))
                 continue
             if r.status_code >= 400:                      # bad key, no permission, etc.
                 raise RuntimeError(f"Gemini error {r.status_code}: {r.text[:400]}")
@@ -37,7 +47,7 @@ def _call(prompt, retries=3):
                 data = json.loads(text)
             except Exception:
                 last = f"{model}: unreadable answer"
-                time.sleep(3)
+                time.sleep(2)
                 continue
             if _working != model:
                 print(f"[gemini] using model {model}")
@@ -76,9 +86,10 @@ Prefer official product, algorithm or policy updates over opinion pieces.
 Stories:
 {listing}
 Return JSON only: {{"index": <number>}}"""
+    data = _call(prompt)
     try:
-        idx = int(_call(prompt)["index"])
-    except Exception:
+        idx = int(data["index"])
+    except (KeyError, ValueError, TypeError):
         idx = 0
     return idx if 0 <= idx < len(cands) else 0
 

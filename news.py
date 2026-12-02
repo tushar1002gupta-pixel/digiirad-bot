@@ -14,8 +14,9 @@ def _clean(t):
 def fetch_candidates(posted, max_age_hours=72, limit=15):
     items = []
     for source, url in FEEDS:
-        try:
-            feed = feedparser.parse(url, agent=UA)
+        try:   # download with a hard time limit (feedparser alone can hang for minutes on a slow site)
+            resp = requests.get(url, headers={"User-Agent": UA}, timeout=(5, 12))
+            feed = feedparser.parse(resp.content)
         except Exception as e:
             print(f"[feed skipped] {source}: {e}")
             continue
