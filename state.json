@@ -21,7 +21,8 @@
     "https://www.socialmediatoday.com/news/google-launches-new-data-tools-amid-ai-shift/876092/",
     "https://www.socialmediatoday.com/news/meta-announces-twelfth-new-app-of-2026/876094/",
     "https://www.searchenginejournal.com/google-ai-ctr-vs-web-search-10-site-check/599708/",
-    "https://ppc.land/eight-parents-sue-google-to-pull-gemini-from-school-chromebooks/"
+    "https://ppc.land/eight-parents-sue-google-to-pull-gemini-from-school-chromebooks/",
+    "https://www.searchenginejournal.com/googles-ai-distillation-reports-add-new-context-to-serp-poisoning/599773/"
   ],
   "rotation": {
     "theme_reel": [
@@ -50,18 +51,17 @@
       "sunset",
       "light",
       "paper",
-      "forest"
+      "forest",
+      "mist"
     ],
     "layout_carousel": [
-      2,
-      0,
-      1
+      2
     ],
     "theme_reel_light": [
       "cream"
     ]
   },
-  "last_theme": "forest",
+  "last_theme": "mist",
   "tg_offset": 461152189,
   "reel_count": 1
 }
