@@ -19,7 +19,8 @@
     "https://www.seroundtable.com/google-search-profiles-goes-global-with-insights-42648.html",
     "https://ppc.land/shopify-merchants-sell-18-1bn-as-california-fines-fedex-and-acast-buys-libsyn/",
     "https://www.socialmediatoday.com/news/google-launches-new-data-tools-amid-ai-shift/876092/",
-    "https://www.socialmediatoday.com/news/meta-announces-twelfth-new-app-of-2026/876094/"
+    "https://www.socialmediatoday.com/news/meta-announces-twelfth-new-app-of-2026/876094/",
+    "https://www.searchenginejournal.com/google-ai-ctr-vs-web-search-10-site-check/599708/"
   ],
   "rotation": {
     "theme_reel": [
@@ -46,16 +47,18 @@
       "ocean",
       "midnight",
       "sunset",
-      "light"
+      "light",
+      "paper"
     ],
     "layout_carousel": [
-      2
+      2,
+      0
     ],
     "theme_reel_light": [
       "cream"
     ]
   },
-  "last_theme": "cream",
+  "last_theme": "paper",
   "tg_offset": 461152189,
   "reel_count": 1
 }
