@@ -16,7 +16,8 @@
     "https://ppc.land/same-rules-fewer-words-google-trims-its-youtube-and-discover-ad-policy/",
     "https://ppc.land/same-clicks-55-more-money-googles-black-friday-bill-at-nests-clients/",
     "https://www.searchenginejournal.com/google-merges-preferred-sources-discover-follows-favorites/599557/",
-    "https://www.seroundtable.com/google-search-profiles-goes-global-with-insights-42648.html"
+    "https://www.seroundtable.com/google-search-profiles-goes-global-with-insights-42648.html",
+    "https://ppc.land/shopify-merchants-sell-18-1bn-as-california-fines-fedex-and-acast-buys-libsyn/"
   ],
   "rotation": {
     "theme_reel": [
@@ -39,13 +40,15 @@
     ],
     "theme_carousel": [
       "ocean",
-      "midnight"
+      "midnight",
+      "sunset"
     ],
     "layout_carousel": [
       0,
-      2
+      2,
+      1
     ]
   },
-  "last_theme": "royal",
+  "last_theme": "sunset",
   "tg_offset": 461152188
 }
