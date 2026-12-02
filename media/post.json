@@ -1,10 +1,15 @@
 {
-  "type": "reel",
+  "type": "carousel",
   "files": [
-    "20261202_reel.mp4"
+    "20261202_slide1.jpg",
+    "20261202_slide2.jpg",
+    "20261202_slide3.jpg",
+    "20261202_slide4.jpg",
+    "20261202_slide5.jpg",
+    "20261202_slide6.jpg"
   ],
-  "caption": "Meta has just announced a brand new app focused on local events! \n\nThis app sources event listings directly from Instagram and Facebook to help users find local happenings easily.\n\nSource: Social Media Today\n\nFollow @digiirada for more digital marketing updates and save this post for later.\n\n#Meta #SocialMediaNews #DigitalMarketing #InstagramUpdate #FacebookEvents #MarketingTips #DigiIrada #LocalEvents",
+  "caption": "New Google Search Console AI click data is here! \nAn early 10-site check shows AI click-through rates are significantly lower than traditional web search CTR.\nUnderstand how AI features affect your website traffic and page performance.\n\nSource: Search Engine Journal\n\nFollow @digiirada for more digital marketing updates and save this post for later!\n\n#DigitalMarketing #SEO #GoogleSearch #SearchConsole #AI #MarketingTips #DigiIrada #SEONews",
   "stamp": "20261202",
-  "link": "https://www.socialmediatoday.com/news/meta-announces-twelfth-new-app-of-2026/876094/",
-  "title": "Meta announces twelfth new app of 2026"
+  "link": "https://www.searchenginejournal.com/google-ai-ctr-vs-web-search-10-site-check/599708/",
+  "title": "Google AI CTR Was Less Than Half Of Web CTR In 10-Site Check via @sejournal, @MattGSouthern"
 }
