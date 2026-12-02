@@ -95,7 +95,13 @@ def generate(forced):
     stamp = now.strftime("%Y%m%d")
     # a different look every day: never the same theme twice in a row
     # reels and carousels each go through all themes before any theme repeats
-    theme_name = pick_fresh(state, f"theme_{ptype}", list(design.THEMES), avoid=state.get("last_theme"))
+    if ptype == "reel":      # reels alternate between a clean light look and a dark look
+        n = state.get("reel_count", 0)
+        state["reel_count"] = n + 1
+        pool, key = (design.LIGHT_THEMES, "theme_reel_light") if n % 2 == 0 else (design.DARK_THEMES, "theme_reel_dark")
+    else:
+        pool, key = list(design.THEMES), "theme_carousel"
+    theme_name = pick_fresh(state, key, pool, avoid=state.get("last_theme"))
     state["last_theme"] = theme_name
     variant = pick_fresh(state, f"layout_{ptype}", [0, 1, 2])
     print(f"Theme: {theme_name} (layout {variant})")

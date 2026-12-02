@@ -23,6 +23,10 @@ MAKE_WEBHOOK_URL = env("MAKE_WEBHOOK_URL")
 #        "auto"    = post it automatically (with the bot's built-in music).
 REEL_DELIVERY = env("REEL_DELIVERY", "approve").lower()
 
+# Language of the reel voice and captions: "english" (default) or "hinglish" (Hindi + English in Roman letters).
+# Switch by adding a GitHub repository variable REEL_LANGUAGE = hinglish
+REEL_LANGUAGE = env("REEL_LANGUAGE", "english").lower()
+
 TELEGRAM_BOT_TOKEN = env("TELEGRAM_BOT_TOKEN")
 TELEGRAM_CHAT_ID = env("TELEGRAM_CHAT_ID")
 

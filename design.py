@@ -15,11 +15,25 @@ THEMES = {
                      on_accent=(30, 14, 84), bg="vertical", deco="circles"),
     "charcoal": dict(top=(18, 18, 22), bottom=(52, 52, 64), accent=(255, 80, 110), accent2=(120, 220, 255),
                      on_accent=(255, 255, 255), bg="radial", deco="bands"),
+    "paper":    dict(top=(255, 255, 255), bottom=(228, 234, 255), accent=(37, 72, 235), accent2=(255, 122, 61),
+                     on_accent=(255, 255, 255), bg="diagonal", deco="circles", light=True),
+    "mist":     dict(top=(246, 242, 255), bottom=(214, 226, 252), accent=(108, 72, 232), accent2=(0, 170, 150),
+                     on_accent=(255, 255, 255), bg="vertical", deco="bands", light=True),
+    # themes built from the Digi Irada logo colours (cyan + yellow)
+    "brand_light": dict(top=(255, 255, 255), bottom=(226, 244, 250), accent=(0, 150, 182), accent2=(255, 190, 20),
+                        on_accent=(255, 255, 255), bg="vertical", deco="grid", light=True),
+    "brand_dark":  dict(top=(8, 12, 26), bottom=(16, 34, 58), accent=(60, 214, 232), accent2=(255, 210, 60),
+                        on_accent=(8, 12, 26), bg="radial", deco="grid"),
+    "cream":       dict(top=(255, 251, 242), bottom=(250, 232, 205), accent=(14, 110, 96), accent2=(240, 110, 60),
+                        on_accent=(255, 255, 255), bg="diagonal", deco="dots", light=True),
     "light":    dict(top=(246, 248, 252), bottom=(214, 226, 250), accent=(36, 76, 230), accent2=(255, 120, 60),
                      on_accent=(255, 255, 255), bg="diagonal", deco="dots", light=True),
 }
 
 WHITE = (255, 255, 255)
+LIGHT_THEMES = [n for n, v in THEMES.items() if v.get("light")]
+DARK_THEMES = [n for n, v in THEMES.items() if not v.get("light")]
+LOGO_PATH = os.path.join("assets", "logo.png")   # optional: delete this file to switch the logo off
 
 
 def pick_theme(last=None, seed=None):
@@ -85,6 +99,12 @@ def _deco(w, h, t):
         for i, off in enumerate((0, 150, 300)):
             d.polygon([(w - 520 + off, 0), (w - 330 + off, 0), (w + 60 + off, h // 2), (w - 130 + off, h // 2)],
                       fill=(*c, a - i * 6))
+    elif t["deco"] == "grid":                      # faint graph-paper grid, like the logo background
+        gc = (*t["accent"], 22 if t.get("light") else 28)
+        for gx in range(0, w, 90):
+            d.line([(gx, 0), (gx, h)], fill=gc, width=2)
+        for gy in range(0, h, 90):
+            d.line([(0, gy), (w, gy)], fill=gc, width=2)
     elif t["deco"] == "dots":
         for gx in range(0, 7):
             for gy in range(0, 5):
@@ -135,3 +155,56 @@ def pill(draw, x, y, text, t, size=34):
     draw.rounded_rectangle([x, y, x + w, y + 66], radius=33, fill=t["accent"])
     draw.text((x + 32, y + 33), text, font=f, fill=t["on_accent"], anchor="lm")
     return w
+
+
+# ---------- logo (optional) ----------
+_logo_cache = {}
+
+
+def logo_chip(height, pad=None, radius=None):
+    """The logo on a small dark rounded badge (readable on light and dark themes). None if no logo file."""
+    if not os.path.exists(LOGO_PATH):
+        return None
+    key = (height, pad, radius)
+    if key in _logo_cache:
+        return _logo_cache[key]
+    logo = Image.open(LOGO_PATH).convert("RGBA")
+    lh = height
+    lw = max(1, int(logo.width * lh / logo.height))
+    logo = logo.resize((lw, lh), Image.LANCZOS)
+    pad = pad if pad is not None else max(10, lh // 7)
+    chip = Image.new("RGBA", (lw + 2 * pad, lh + 2 * pad), (0, 0, 0, 0))
+    ImageDraw.Draw(chip).rounded_rectangle([0, 0, chip.width - 1, chip.height - 1],
+                                           radius=radius or max(14, lh // 5), fill=(14, 16, 30, 255))
+    chip.alpha_composite(logo, (pad, pad))
+    _logo_cache[key] = chip
+    return chip
+
+
+# ---------- highlighted key words ----------
+def highlight_words(text):
+    """Pick 1-2 words to colour: numbers and product names (capitalised words), else the longest word."""
+    toks = [w.strip(".,:;!?\"'()") for w in text.split()]
+    pick = [w for i, w in enumerate(toks) if w and (any(c.isdigit() for c in w) or (i > 0 and w[0].isupper()))]
+    if not pick:
+        long = [w for w in toks if len(w) >= 6]
+        pick = [max(long, key=len)] if long else []
+    return {w.lower() for w in pick[:2]}
+
+
+def draw_rich(draw, lines, x, y, fnt, size, base, accent, hl, spacing=1.2, center_x=None):
+    """Like draw_lines, but words in `hl` get the accent colour and an underline."""
+    space = draw.textlength(" ", font=fnt)
+    for line in lines:
+        words = line.split()
+        widths = [draw.textlength(w, font=fnt) for w in words]
+        total = sum(widths) + space * (len(words) - 1)
+        cx = (center_x - total / 2) if center_x is not None else x
+        for w, wd in zip(words, widths):
+            on = w.strip(".,:;!?\"'()").lower() in hl
+            draw.text((cx, y), w, font=fnt, fill=accent if on else base)
+            if on:
+                draw.rectangle([cx, y + int(size * 1.04), cx + wd, y + int(size * 1.04) + max(5, size // 14)], fill=accent)
+            cx += wd + space
+        y += int(size * spacing)
+    return y
