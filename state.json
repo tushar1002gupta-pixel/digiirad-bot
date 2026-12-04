@@ -25,7 +25,8 @@
     "https://www.searchenginejournal.com/googles-ai-distillation-reports-add-new-context-to-serp-poisoning/599773/",
     "https://www.searchenginejournal.com/the-panda-style-update-happened-google-called-it-the-november-core-update/599767/",
     "https://www.searchenginejournal.com/googles-core-update-saw-blog-traffic-fall-as-store-pages-gained/600168/",
-    "https://www.seroundtable.com/google-ai-mode-gemini-4-neon-42681.html"
+    "https://www.seroundtable.com/google-ai-mode-gemini-4-neon-42681.html",
+    "https://www.seroundtable.com/microsoft-bing-ai-mode-ads-42676.html"
   ],
   "rotation": {
     "theme_reel": [
@@ -36,7 +37,8 @@
       "royal"
     ],
     "layout_reel": [
-      1
+      1,
+      2
     ],
     "music": [
       "assets/music/track10_city_groove.mp3",
@@ -45,7 +47,8 @@
       "assets/music/track08_deep_think.mp3",
       "assets/music/track01_calm_focus.mp3",
       "assets/music/track09_hopeful_rise.mp3",
-      "assets/music/track11_clean_launch.mp3"
+      "assets/music/track11_clean_launch.mp3",
+      "assets/music/track07_sunny_walk.mp3"
     ],
     "theme_carousel": [
       "ocean",
@@ -64,13 +67,14 @@
       0
     ],
     "theme_reel_light": [
-      "cream"
+      "cream",
+      "light"
     ],
     "theme_reel_dark": [
       "brand_dark"
     ]
   },
-  "last_theme": "brand_dark",
+  "last_theme": "light",
   "tg_offset": 461152190,
-  "reel_count": 2
+  "reel_count": 3
 }
