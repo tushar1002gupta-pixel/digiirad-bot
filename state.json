@@ -24,7 +24,8 @@
     "https://ppc.land/eight-parents-sue-google-to-pull-gemini-from-school-chromebooks/",
     "https://www.searchenginejournal.com/googles-ai-distillation-reports-add-new-context-to-serp-poisoning/599773/",
     "https://www.searchenginejournal.com/the-panda-style-update-happened-google-called-it-the-november-core-update/599767/",
-    "https://www.searchenginejournal.com/googles-core-update-saw-blog-traffic-fall-as-store-pages-gained/600168/"
+    "https://www.searchenginejournal.com/googles-core-update-saw-blog-traffic-fall-as-store-pages-gained/600168/",
+    "https://www.seroundtable.com/google-ai-mode-gemini-4-neon-42681.html"
   ],
   "rotation": {
     "theme_reel": [
@@ -35,9 +36,7 @@
       "royal"
     ],
     "layout_reel": [
-      2,
-      1,
-      0
+      1
     ],
     "music": [
       "assets/music/track10_city_groove.mp3",
@@ -45,7 +44,8 @@
       "assets/music/track12_quiet_focus.mp3",
       "assets/music/track08_deep_think.mp3",
       "assets/music/track01_calm_focus.mp3",
-      "assets/music/track09_hopeful_rise.mp3"
+      "assets/music/track09_hopeful_rise.mp3",
+      "assets/music/track11_clean_launch.mp3"
     ],
     "theme_carousel": [
       "ocean",
@@ -65,9 +65,12 @@
     ],
     "theme_reel_light": [
       "cream"
+    ],
+    "theme_reel_dark": [
+      "brand_dark"
     ]
   },
-  "last_theme": "cream",
+  "last_theme": "brand_dark",
   "tg_offset": 461152189,
-  "reel_count": 1
+  "reel_count": 2
 }
