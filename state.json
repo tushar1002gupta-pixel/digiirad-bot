@@ -23,7 +23,8 @@
     "https://www.searchenginejournal.com/google-ai-ctr-vs-web-search-10-site-check/599708/",
     "https://ppc.land/eight-parents-sue-google-to-pull-gemini-from-school-chromebooks/",
     "https://www.searchenginejournal.com/googles-ai-distillation-reports-add-new-context-to-serp-poisoning/599773/",
-    "https://www.searchenginejournal.com/the-panda-style-update-happened-google-called-it-the-november-core-update/599767/"
+    "https://www.searchenginejournal.com/the-panda-style-update-happened-google-called-it-the-november-core-update/599767/",
+    "https://www.searchenginejournal.com/googles-core-update-saw-blog-traffic-fall-as-store-pages-gained/600168/"
   ],
   "rotation": {
     "theme_reel": [
@@ -54,17 +55,19 @@
       "paper",
       "forest",
       "mist",
-      "brand_light"
+      "brand_light",
+      "cream"
     ],
     "layout_carousel": [
       2,
-      1
+      1,
+      0
     ],
     "theme_reel_light": [
       "cream"
     ]
   },
-  "last_theme": "brand_light",
+  "last_theme": "cream",
   "tg_offset": 461152189,
   "reel_count": 1
 }
