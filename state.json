@@ -27,7 +27,8 @@
     "https://www.searchenginejournal.com/googles-core-update-saw-blog-traffic-fall-as-store-pages-gained/600168/",
     "https://www.seroundtable.com/google-ai-mode-gemini-4-neon-42681.html",
     "https://www.seroundtable.com/microsoft-bing-ai-mode-ads-42676.html",
-    "https://ppc.land/google-ai-mode-use-climbs-478-as-ai-overviews-funnel-users-in-nectiv-finds/"
+    "https://ppc.land/google-ai-mode-use-climbs-478-as-ai-overviews-funnel-users-in-nectiv-finds/",
+    "https://ppc.land/amazons-audio-ads-can-run-on-spotify-siriusxm-iheart-and-dax/"
   ],
   "rotation": {
     "theme_reel": [
@@ -62,12 +63,11 @@
       "forest",
       "mist",
       "brand_light",
-      "cream"
+      "cream",
+      "brand_dark"
     ],
     "layout_carousel": [
-      2,
-      1,
-      0
+      2
     ],
     "theme_reel_light": [
       "cream",
@@ -78,7 +78,7 @@
       "sunset"
     ]
   },
-  "last_theme": "sunset",
+  "last_theme": "brand_dark",
   "tg_offset": 461152192,
   "reel_count": 4
 }
