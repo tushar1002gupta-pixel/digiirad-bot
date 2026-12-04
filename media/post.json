@@ -1,10 +1,15 @@
 {
-  "type": "reel",
+  "type": "carousel",
   "files": [
-    "20261205_reel.mp4"
+    "20261205_slide1.jpg",
+    "20261205_slide2.jpg",
+    "20261205_slide3.jpg",
+    "20261205_slide4.jpg",
+    "20261205_slide5.jpg",
+    "20261205_slide6.jpg"
   ],
-  "caption": "Google AI Mode usage just grew massively!\n\nA recent analysis based on Similarweb data reveals a 478% increase in Google AI Mode usage over the past year, with AI Overviews acting as the main funnel for users.\n\nSource: PPC Land\n\nFollow @digiirada for more digital marketing updates and save this post for later!\n\n#DigitalMarketing #SEO #GoogleAI #SearchMarketing #MarketingNews #AIOverviews #DigitalStrategy #DigiIrada",
+  "caption": "Amazon Ads just updated its audio advertising guide! 🎧\n\nWhat changed: The guide now officially lists key audio partners like Spotify, SiriusXM AdsWizz, iHeart, and DAX alongside Amazon's own services.\nWhy it matters: Advertisers and marketers can understand all reachable partners, inventory groups, and campaign rules in one place.\n\nSource: PPC Land\n\nFollow @digiirada for more digital marketing updates and save this post for later! 📌\n\n#AmazonAds #DigitalMarketing #AudioAdvertising #SpotifyAds #MarketingNews #MediaBuying #DigiIrada #MarketingTips",
   "stamp": "20261205",
-  "link": "https://ppc.land/google-ai-mode-use-climbs-478-as-ai-overviews-funnel-users-in-nectiv-finds/",
-  "title": "Google AI Mode use climbs 478% as AI Overviews funnel users in, Nectiv finds"
+  "link": "https://ppc.land/amazons-audio-ads-can-run-on-spotify-siriusxm-iheart-and-dax/",
+  "title": "Amazon's audio ads can run on Spotify, SiriusXM, iHeart and DAX"
 }
