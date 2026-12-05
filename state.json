@@ -28,7 +28,8 @@
     "https://www.seroundtable.com/google-ai-mode-gemini-4-neon-42681.html",
     "https://www.seroundtable.com/microsoft-bing-ai-mode-ads-42676.html",
     "https://ppc.land/google-ai-mode-use-climbs-478-as-ai-overviews-funnel-users-in-nectiv-finds/",
-    "https://ppc.land/amazons-audio-ads-can-run-on-spotify-siriusxm-iheart-and-dax/"
+    "https://ppc.land/amazons-audio-ads-can-run-on-spotify-siriusxm-iheart-and-dax/",
+    "https://ppc.land/game-every-new-acronym-arrives-with-somebody-selling-it/"
   ],
   "rotation": {
     "theme_reel": [
@@ -39,9 +40,7 @@
       "royal"
     ],
     "layout_reel": [
-      1,
-      2,
-      0
+      1
     ],
     "music": [
       "assets/music/track10_city_groove.mp3",
@@ -52,7 +51,8 @@
       "assets/music/track09_hopeful_rise.mp3",
       "assets/music/track11_clean_launch.mp3",
       "assets/music/track07_sunny_walk.mp3",
-      "assets/music/track03_night_drive.mp3"
+      "assets/music/track03_night_drive.mp3",
+      "assets/music/track02_bright_start.mp3"
     ],
     "theme_carousel": [
       "ocean",
@@ -71,14 +71,15 @@
     ],
     "theme_reel_light": [
       "cream",
-      "light"
+      "light",
+      "mist"
     ],
     "theme_reel_dark": [
       "brand_dark",
       "sunset"
     ]
   },
-  "last_theme": "brand_dark",
+  "last_theme": "mist",
   "tg_offset": 461152192,
-  "reel_count": 4
+  "reel_count": 5
 }
