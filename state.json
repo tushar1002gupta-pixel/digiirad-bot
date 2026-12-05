@@ -29,7 +29,8 @@
     "https://www.seroundtable.com/microsoft-bing-ai-mode-ads-42676.html",
     "https://ppc.land/google-ai-mode-use-climbs-478-as-ai-overviews-funnel-users-in-nectiv-finds/",
     "https://ppc.land/amazons-audio-ads-can-run-on-spotify-siriusxm-iheart-and-dax/",
-    "https://ppc.land/game-every-new-acronym-arrives-with-somebody-selling-it/"
+    "https://ppc.land/game-every-new-acronym-arrives-with-somebody-selling-it/",
+    "https://www.searchenginejournal.com/googles-generative-ai-click-reports-in-gsc-what-you-can-do-with-this-information/600094/"
   ],
   "rotation": {
     "theme_reel": [
@@ -40,7 +41,8 @@
       "royal"
     ],
     "layout_reel": [
-      1
+      1,
+      0
     ],
     "music": [
       "assets/music/track10_city_groove.mp3",
@@ -52,7 +54,8 @@
       "assets/music/track11_clean_launch.mp3",
       "assets/music/track07_sunny_walk.mp3",
       "assets/music/track03_night_drive.mp3",
-      "assets/music/track02_bright_start.mp3"
+      "assets/music/track02_bright_start.mp3",
+      "assets/music/track06_tech_pulse.mp3"
     ],
     "theme_carousel": [
       "ocean",
@@ -76,10 +79,11 @@
     ],
     "theme_reel_dark": [
       "brand_dark",
-      "sunset"
+      "sunset",
+      "ocean"
     ]
   },
-  "last_theme": "mist",
+  "last_theme": "ocean",
   "tg_offset": 461152193,
-  "reel_count": 5
+  "reel_count": 6
 }
