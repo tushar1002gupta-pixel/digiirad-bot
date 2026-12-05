@@ -1,11 +1,9 @@
-Want to see how your site performs in Google's AI features? Google Search Console now shows generative AI click reports!
+Google shared a major update about how AI Mode handles structured data! 🚀
 
-AI search traffic is growing, going from 7.8% of total clicks in June 2026 to 19.8% by November 2026.
-
-You can export this data to find out which pages drive clicks and which are used for AI grounding.
+AI Mode doesn't read your raw page JSON-LD directly at query time. Instead, Google cleans and filters schema markup into indexed entities to support AI responses.
 
 Source: Search Engine Journal
 
-Follow @digiirada for more digital marketing tips and save this post for later!
+Follow @digiirada for more digital marketing updates and save this post for later! 📌
 
-#DigitalMarketing #SEO #GoogleSearchConsole #AIOverviews #ContentMarketing #SEOTips #GoogleUpdates #DigiIrada
+#digiirada #seo #google #structureddata #digitalmarketing #searchenginenews #aimode #seonews

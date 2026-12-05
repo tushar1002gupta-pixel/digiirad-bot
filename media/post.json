@@ -1,10 +1,15 @@
 {
-  "type": "reel",
+  "type": "carousel",
   "files": [
-    "20261205_reel.mp4"
+    "20261205_slide1.jpg",
+    "20261205_slide2.jpg",
+    "20261205_slide3.jpg",
+    "20261205_slide4.jpg",
+    "20261205_slide5.jpg",
+    "20261205_slide6.jpg"
   ],
-  "caption": "Want to see how your site performs in Google's AI features? Google Search Console now shows generative AI click reports!\n\nAI search traffic is growing, going from 7.8% of total clicks in June 2026 to 19.8% by November 2026.\n\nYou can export this data to find out which pages drive clicks and which are used for AI grounding.\n\nSource: Search Engine Journal\n\nFollow @digiirada for more digital marketing tips and save this post for later!\n\n#DigitalMarketing #SEO #GoogleSearchConsole #AIOverviews #ContentMarketing #SEOTips #GoogleUpdates #DigiIrada",
+  "caption": "Google shared a major update about how AI Mode handles structured data! 🚀\n\nAI Mode doesn't read your raw page JSON-LD directly at query time. Instead, Google cleans and filters schema markup into indexed entities to support AI responses.\n\nSource: Search Engine Journal\n\nFollow @digiirada for more digital marketing updates and save this post for later! 📌\n\n#digiirada #seo #google #structureddata #digitalmarketing #searchenginenews #aimode #seonews",
   "stamp": "20261205",
-  "link": "https://www.searchenginejournal.com/googles-generative-ai-click-reports-in-gsc-what-you-can-do-with-this-information/600094/",
-  "title": "Google’s Generative AI Click Reports In GSC: What You Can Do With This Information via @sejournal, @marie_haynes"
+  "link": "https://www.searchenginejournal.com/google-shows-how-structured-data-reaches-ai-mode-answers/600308/",
+  "title": "Google: Schema Feeds Indexing Pipelines, Not AI Mode Directly via @sejournal, @MattGSouthern"
 }
